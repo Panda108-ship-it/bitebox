@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Profile</title>
+</head>
+<body>
+
+  <h4 align="center">Create Profile</h4>
+
+  <form action="#" method="post">
+    <table align="center" cellpadding="3">
+      <tr>
+        <td align="right"><b><label for="fname">First Name:</label></b></td>
+        <td>
+          <input type="text" id="fname" name="fname"
+                 placeholder="First Name" required>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right"><b><label for="lname">Last Name:</label></b></td>
+        <td>
+          <input type="text" id="lname" name="lname"
+                 placeholder="Last Name" required>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right"><b><label for="dob">Date of Birth:</label></b></td>
+        <td>
+          <input type="date" id="dob" name="dob" required>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right"><b><label for="age">Enter age:</label></b></td>
+        <td>
+          <input type="number" id="age" name="age" placeholder="Age"
+                 min="1" step="1" required>
+          <font color="red"><b></b></font>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right"><b>Gender:</b></td>
+        <td>
+          <input type="radio" id="male" name="gender" value="male"
+                 checked required>
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+          <font color="red"><b></b></font>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right"><b><label for="current">Current Address:</label></b></td>
+        <td>
+          <textarea id="current" name="current" rows="8" cols="40"
+                    required></textarea>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right"><b><label for="permanent">Permanent Address:</label></b></td>
+        <td>
+          <textarea id="permanent" name="permanent" rows="8" cols="40"
+                    required></textarea>
+        </td>
+      </tr>
+
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Create">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
